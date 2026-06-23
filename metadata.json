@@ -1,0 +1,6 @@
+{
+  "name": "Sharapat KPI Performance Management System",
+  "description": "Enterprise performance dashboard for Sales, Livestream, SMM, Sourcing, and Logistics, powered by Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

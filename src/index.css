@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  /* Default is Dark Mode to keep current theme style as dark mode */
+  --bg-primary: #0b0f19;
+  --bg-secondary: #111827;
+  --bg-tertiary: #0d131f;
+  --bg-card: #111827;
+  --bg-hover: #1e293b;
+  --bg-accent-hover: #1f2937;
+  --bg-dark-only: #162032;
+  
+  --border-primary: #1e293b;
+  --border-secondary: #2d3d5a;
+  --border-dark-only: #24334d;
+  
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-tertiary: #64748b;
+  --text-white: #ffffff;
+  
+  --input-bg: #1e293b;
+  --input-border: #2d3d5a;
+  --shadow-color: rgba(0, 0, 0, 0.4);
+}
+
+:root.light {
+  /* Light Mode overrides */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-hover: #f1f5f9;
+  --bg-accent-hover: #e2e8f0;
+  --bg-dark-only: #f1f5f9;
+  
+  --border-primary: #e2e8f0;
+  --border-secondary: #cbd5e1;
+  --border-dark-only: #cbd5e1;
+  
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-tertiary: #64748b;
+  --text-white: #0f172a;
+  
+  --input-bg: #ffffff;
+  --input-border: #cbd5e1;
+  --shadow-color: rgba(148, 163, 184, 0.1);
+}
+
+@theme {
+  --color-theme-main: var(--bg-primary);
+  --color-theme-panel: var(--bg-secondary);
+  --color-theme-sub: var(--bg-tertiary);
+  --color-theme-card: var(--bg-card);
+  --color-theme-hover: var(--bg-hover);
+  --color-theme-accent-hover: var(--bg-accent-hover);
+  --color-theme-dark-only: var(--bg-dark-only);
+  
+  --color-theme-border: var(--border-primary);
+  --color-theme-border-sub: var(--border-secondary);
+  --color-theme-border-dark-only: var(--border-dark-only);
+  
+  --color-theme-text: var(--text-primary);
+  --color-theme-muted: var(--text-secondary);
+  --color-theme-dim: var(--text-tertiary);
+  --color-theme-white: var(--text-white);
+  
+  --color-theme-input: var(--input-bg);
+  --color-theme-input-border: var(--input-border);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
