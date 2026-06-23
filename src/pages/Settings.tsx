@@ -98,24 +98,24 @@ export const Settings: React.FC = () => {
       )}
 
       {/* Tabs */}
-      <div className="flex border-b border-theme-border gap-6 text-sm font-semibold">
+      <div className="flex border-b border-theme-border gap-3 md:gap-6 text-[11px] md:text-sm font-semibold overflow-x-auto">
         <button
           onClick={() => setActiveTab('kpi')}
-          className={`pb-3 flex items-center gap-2 border-b-2 transition ${
+          className={`pb-3 flex items-center gap-1.5 md:gap-2 border-b-2 transition shrink-0 ${
             activeTab === 'kpi' ? 'border-emerald-500 text-emerald-400 font-bold' : 'border-transparent text-theme-muted hover:text-white'
           }`}
         >
-          <Settings2 className="w-4 h-4" />
-          General & KPI Metrics
+          <Settings2 className="w-3.5 h-3.5 md:w-4 md:h-4 shrink-0" />
+          <span>General & KPI Metrics</span>
         </button>
         <button
           onClick={() => setActiveTab('guides')}
-          className={`pb-3 flex items-center gap-2 border-b-2 transition ${
+          className={`pb-3 flex items-center gap-1.5 md:gap-2 border-b-2 transition shrink-0 ${
             activeTab === 'guides' ? 'border-emerald-500 text-emerald-400 font-bold' : 'border-transparent text-theme-muted hover:text-white'
           }`}
         >
-          <BookOpen className="w-4 h-4" />
-          Installation & Deploys Guide
+          <BookOpen className="w-3.5 h-3.5 md:w-4 md:h-4 shrink-0" />
+          <span>Installation & Deploys Guide</span>
         </button>
       </div>
 

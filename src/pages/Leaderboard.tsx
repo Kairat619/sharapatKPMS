@@ -60,10 +60,10 @@ export const Leaderboard: React.FC = () => {
           <Sparkles className="w-3.5 h-3.5" />
           {t('leaderboardTitle')}
         </div>
-        <h2 className="text-3xl font-black tracking-tight text-white">
+        <h2 className="text-xl md:text-3xl font-black tracking-tight text-white">
           Championship Standings
         </h2>
-        <p className="text-sm text-theme-muted max-w-2xl mx-auto">
+        <p className="text-xs md:text-sm text-theme-muted max-w-2xl mx-auto px-4">
           {t('leaderboardSubtitle')}
         </p>
       </div>

@@ -36,7 +36,7 @@ export const Login: React.FC = () => {
         </div>
 
         {/* Login card */}
-        <form onSubmit={handleSubmit} className="bg-theme-panel border border-theme-border rounded-2xl p-8 space-y-6">
+        <form onSubmit={handleSubmit} className="bg-theme-panel border border-theme-border rounded-2xl p-5 md:p-8 space-y-5 md:space-y-6">
           <div className="text-center">
             <h2 className="text-lg font-semibold text-theme-white">Sign In</h2>
             <p className="text-xs text-theme-muted mt-1">Select your role and enter password</p>

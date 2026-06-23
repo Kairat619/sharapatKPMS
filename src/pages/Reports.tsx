@@ -224,15 +224,15 @@ export const Reports: React.FC = () => {
 
         {/* Table representation */}
         <div className="overflow-x-auto">
-          <table className="w-full text-left text-xs font-mono text-theme-muted border-collapse">
+          <table className="w-full text-left text-xs font-mono text-theme-muted border-collapse min-w-[600px]">
             <thead>
               <tr className="border-b border-theme-border text-theme-muted uppercase tracking-widest text-[9px] font-bold">
-                <th className="py-3 px-4">{t('logTimestamp')}</th>
-                <th className="py-3 px-4">{t('logUser')}</th>
-                <th className="py-3 px-4">{t('logAction')}</th>
-                <th className="py-3 px-4">{t('logEntity')}</th>
-                <th className="py-3 px-4">Record ID</th>
-                <th className="py-3 px-4 print:hidden">{t('logDetails')}</th>
+                <th className="py-2.5 px-3 md:py-3 md:px-4">{t('logTimestamp')}</th>
+                <th className="py-2.5 px-3 md:py-3 md:px-4">{t('logUser')}</th>
+                <th className="py-2.5 px-3 md:py-3 md:px-4">{t('logAction')}</th>
+                <th className="py-2.5 px-3 md:py-3 md:px-4">{t('logEntity')}</th>
+                <th className="py-2.5 px-3 md:py-3 md:px-4">Record ID</th>
+                <th className="py-2.5 px-3 md:py-3 md:px-4 print:hidden">{t('logDetails')}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#1e293b]/55">
@@ -244,22 +244,22 @@ export const Reports: React.FC = () => {
 
                   return (
                     <tr key={idx} className="hover:bg-theme-hover/30 transition">
-                      <td className="py-3 px-4 text-[10px] text-theme-dim">
+                      <td className="py-2.5 px-3 md:py-3 md:px-4 text-[10px] text-theme-dim">
                         {new Date(item.timestamp).toLocaleString()}
                       </td>
-                      <td className="py-3 px-4 font-semibold text-theme-white">
+                      <td className="py-2.5 px-3 md:py-3 md:px-4 font-semibold text-theme-white">
                         {item.user}
                       </td>
-                      <td className={`py-3 px-4 font-bold ${badge}`}>
+                      <td className={`py-2.5 px-3 md:py-3 md:px-4 font-bold ${badge}`}>
                         {item.action}
                       </td>
-                      <td className="py-3 px-4 text-theme-muted">
+                      <td className="py-2.5 px-3 md:py-3 md:px-4 text-theme-muted">
                         {item.entity}
                       </td>
-                      <td className="py-3 px-4 text-[11px] text-emerald-400 font-semibold uppercase">
+                      <td className="py-2.5 px-3 md:py-3 md:px-4 text-[11px] text-emerald-400 font-semibold uppercase">
                         {item.recordId}
                       </td>
-                      <td className="py-3 px-4 text-theme-dim max-w-xs truncate print:hidden" title={item.details}>
+                      <td className="py-2.5 px-3 md:py-3 md:px-4 text-theme-dim max-w-xs truncate print:hidden" title={item.details}>
                         {item.details}
                       </td>
                     </tr>

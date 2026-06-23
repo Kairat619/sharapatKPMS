@@ -197,11 +197,11 @@ export const Employees: React.FC = () => {
 
                 {/* Extended Details pane */}
                 {isExpanded && (
-                  <div className="px-5 pb-5 pt-1 border-t border-theme-border/55 bg-theme-sub text-xs">
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4 py-4">
+                  <div className="px-4 md:px-5 pb-5 pt-1 border-t border-theme-border/55 bg-theme-sub text-xs">
+                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-6 gap-3 md:gap-4 py-4">
                       {/* Mapping the constituent KPI values */}
                       {Object.entries(emp.metrics).map(([metricKey, mVal]: any) => (
-                        <div key={metricKey} className="p-3 bg-theme-panel rounded-xl border border-theme-border flex flex-col justify-between">
+                        <div key={metricKey} className="p-2.5 md:p-3 bg-theme-panel rounded-xl border border-theme-border flex flex-col justify-between">
                           <div>
                             <span className="text-[10px] text-theme-muted uppercase tracking-wider block font-medium mb-1 truncate">{metricKey}</span>
                             <span className="text-xs font-bold text-theme-white block">

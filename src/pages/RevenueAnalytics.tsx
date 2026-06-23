@@ -77,7 +77,7 @@ export const RevenueAnalytics: React.FC = () => {
               <span className="text-[10px] text-theme-muted uppercase tracking-widest font-mono block mb-1">
                 {t('roas')}
               </span>
-              <h3 className="text-2xl font-black text-emerald-500 tracking-tight">{ratios.roas}x</h3>
+              <h3 className="text-xl md:text-xl md:text-2xl font-black text-emerald-500 tracking-tight">{ratios.roas}x</h3>
             </div>
             <div className="p-2.5 bg-emerald-500/10 text-emerald-500 rounded-xl">
               <TrendingUp className="w-4.5 h-4.5" />
@@ -95,7 +95,7 @@ export const RevenueAnalytics: React.FC = () => {
               <span className="text-[10px] text-theme-muted uppercase tracking-widest font-mono block mb-1">
                 {t('conversionRate')}
               </span>
-              <h3 className="text-2xl font-black text-theme-white tracking-tight">{ratios.conversionRate}%</h3>
+              <h3 className="text-xl md:text-2xl font-black text-theme-white tracking-tight">{ratios.conversionRate}%</h3>
             </div>
             <div className="p-2.5 bg-blue-500/10 text-blue-500 rounded-xl">
               <Percent className="w-4.5 h-4.5" />
@@ -113,7 +113,7 @@ export const RevenueAnalytics: React.FC = () => {
               <span className="text-[10px] text-theme-muted uppercase tracking-widest font-mono block mb-1">
                 {t('costPerLead')}
               </span>
-              <h3 className="text-2xl font-black text-rose-500 tracking-tight">${ratios.costPerLead}</h3>
+              <h3 className="text-xl md:text-2xl font-black text-rose-500 tracking-tight">${ratios.costPerLead}</h3>
             </div>
             <div className="p-2.5 bg-rose-500/10 text-rose-500 rounded-xl">
               <Award className="w-4.5 h-4.5" />
@@ -131,7 +131,7 @@ export const RevenueAnalytics: React.FC = () => {
               <span className="text-[10px] text-theme-muted uppercase tracking-widest font-mono block mb-1">
                 {t('salesGrowth')}
               </span>
-              <h3 className="text-2xl font-black text-theme-white tracking-tight">+{ratios.salesGrowth}%</h3>
+              <h3 className="text-xl md:text-2xl font-black text-theme-white tracking-tight">+{ratios.salesGrowth}%</h3>
             </div>
             <div className="p-2.5 bg-theme-hover text-theme-text rounded-xl">
               <ArrowUpRight className="w-4.5 h-4.5" />
@@ -154,7 +154,7 @@ export const RevenueAnalytics: React.FC = () => {
             <p className="text-xs text-theme-muted mt-0.5">Dual-axis revenue vs adspend curves</p>
           </div>
         </div>
-        <div className="h-[310px]">
+        <div className="h-[220px] md:h-[310px]">
           <ResponsiveContainer width="100%" height="100%">
             <AreaChart data={financialTrend}>
               <defs>

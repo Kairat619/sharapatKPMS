@@ -123,17 +123,17 @@ export const Dashboard: React.FC = () => {
   return (
     <div className="space-y-8">
       {/* Page header */}
-      <div className="flex items-center justify-between">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <h2 className="text-2xl font-bold tracking-tight text-theme-white mb-1">
+          <h2 className="text-xl md:text-2xl font-bold tracking-tight text-theme-white mb-1">
             {t('dashboard')}
           </h2>
-          <p className="text-sm text-theme-muted">
+          <p className="text-xs md:text-sm text-theme-muted">
             {t('setupIntro')}
           </p>
         </div>
-        <div className="bg-theme-panel border border-theme-border px-4 py-2 rounded-xl text-sm flex items-center gap-2">
-          <span className="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+        <div className="self-start sm:self-auto bg-theme-panel border border-theme-border px-3 md:px-4 py-2 rounded-xl text-xs md:text-sm flex items-center gap-2 shrink-0">
+          <span className="w-2 h-2 md:w-2.5 md:h-2.5 rounded-full bg-emerald-500"></span>
           <span className="font-semibold text-theme-muted">Period: June 2026</span>
         </div>
       </div>
@@ -145,7 +145,7 @@ export const Dashboard: React.FC = () => {
           <div className="flex justify-between items-start">
             <div>
               <p className="text-xs font-medium text-theme-muted uppercase tracking-wider mb-2">{t('totalRevenue')}</p>
-              <h3 className="text-3xl font-bold text-theme-white tracking-tight">${stats.totalRevenue.toLocaleString()}</h3>
+              <h3 className="text-xl md:text-3xl font-bold text-theme-white tracking-tight">${stats.totalRevenue.toLocaleString()}</h3>
             </div>
             <div className="p-3 bg-emerald-500/10 rounded-xl text-emerald-400 group-hover:scale-110 transition-transform">
               <DollarSign className="w-5 h-5" />
@@ -161,7 +161,7 @@ export const Dashboard: React.FC = () => {
           <div className="flex justify-between items-start">
             <div>
               <p className="text-xs font-medium text-theme-muted uppercase tracking-wider mb-2">{t('totalLeads')}</p>
-              <h3 className="text-3xl font-bold text-theme-white tracking-tight">{stats.totalLeads.toLocaleString()}</h3>
+              <h3 className="text-xl md:text-3xl font-bold text-theme-white tracking-tight">{stats.totalLeads.toLocaleString()}</h3>
             </div>
             <div className="p-3 bg-emerald-500/10 rounded-xl text-teal-400 group-hover:scale-110 transition-transform">
               <Inbox className="w-5 h-5" />
@@ -177,7 +177,7 @@ export const Dashboard: React.FC = () => {
           <div className="flex justify-between items-start">
             <div>
               <p className="text-xs font-medium text-theme-muted uppercase tracking-wider mb-2">{t('avgKpiScore')}</p>
-              <h3 className="text-3xl font-bold text-theme-white tracking-tight">{stats.avgKpiScore}%</h3>
+              <h3 className="text-xl md:text-3xl font-bold text-theme-white tracking-tight">{stats.avgKpiScore}%</h3>
             </div>
             <div className="p-3 bg-emerald-500/10 rounded-xl text-amber-400 group-hover:scale-110 transition-transform">
               <Award className="w-5 h-5" />
@@ -194,7 +194,7 @@ export const Dashboard: React.FC = () => {
           <div className="flex justify-between items-start">
             <div>
               <p className="text-xs font-medium text-theme-muted uppercase tracking-wider mb-2">{t('totalSales')}</p>
-              <h3 className="text-3xl font-bold text-theme-white tracking-tight">{stats.totalSales.toLocaleString()}</h3>
+              <h3 className="text-xl md:text-3xl font-bold text-theme-white tracking-tight">{stats.totalSales.toLocaleString()}</h3>
             </div>
             <div className="p-3 bg-theme-hover rounded-xl text-blue-400">
               <TrendingUp className="w-5 h-5" />
@@ -209,7 +209,7 @@ export const Dashboard: React.FC = () => {
           <div className="flex justify-between items-start">
             <div>
               <p className="text-xs font-medium text-theme-muted uppercase tracking-wider mb-2">{t('totalEmployees')}</p>
-              <h3 className="text-3xl font-bold text-theme-white tracking-tight">{stats.totalEmployees}</h3>
+              <h3 className="text-xl md:text-3xl font-bold text-theme-white tracking-tight">{stats.totalEmployees}</h3>
             </div>
             <div className="p-3 bg-theme-hover rounded-xl text-purple-400">
               <Users className="w-5 h-5" />
@@ -224,7 +224,7 @@ export const Dashboard: React.FC = () => {
           <div className="flex justify-between items-start">
             <div>
               <p className="text-xs font-medium text-theme-muted uppercase tracking-wider mb-2">{t('totalDepartments')}</p>
-              <h3 className="text-3xl font-bold text-theme-white tracking-tight">{stats.totalDepartments}</h3>
+              <h3 className="text-xl md:text-3xl font-bold text-theme-white tracking-tight">{stats.totalDepartments}</h3>
             </div>
             <div className="p-3 bg-theme-hover rounded-xl text-pink-400">
               <Briefcase className="w-5 h-5" />
@@ -243,7 +243,7 @@ export const Dashboard: React.FC = () => {
           <h4 className="text-sm font-semibold text-theme-white uppercase tracking-wider mb-4">
             {t('revenueTrendLine')}
           </h4>
-          <div className="h-[300px]">
+          <div className="h-[220px] md:h-[300px]">
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={dailyTrend}>
                 <defs>
@@ -294,7 +294,7 @@ export const Dashboard: React.FC = () => {
                   </PieChart>
                 </ResponsiveContainer>
               </div>
-              <div className="w-full grid grid-cols-3 gap-2 mt-2">
+              <div className="w-full grid grid-cols-3 gap-1 md:gap-2 mt-2">
                 {distributionData.map((d, i) => (
                   <div key={i} className="text-center p-2 rounded-lg bg-theme-sub border border-theme-border">
                     <span className="block text-lg font-bold" style={{ color: d.color }}>{d.value}</span>
@@ -317,7 +317,7 @@ export const Dashboard: React.FC = () => {
           <h4 className="text-sm font-semibold text-theme-white uppercase tracking-wider mb-4">
             {t('deptRankTitle')}
           </h4>
-          <div className="h-[280px]">
+          <div className="h-[220px] md:h-[280px]">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={departmentScores} layout="vertical">
                 <CartesianGrid strokeDasharray="3 3" stroke={theme === 'dark' ? '#1e293b' : '#e2e8f0'} horizontal={false} />

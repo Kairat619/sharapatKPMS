@@ -175,51 +175,51 @@ export const Users: React.FC = () => {
       {/* Grid of registered user personnel */}
       <div className="bg-theme-panel border border-theme-border rounded-2xl overflow-hidden">
         <div className="overflow-x-auto">
-          <table className="w-full text-left text-xs font-mono text-theme-muted border-collapse">
+              <table className="w-full text-left text-xs font-mono text-theme-muted border-collapse min-w-[650px]">
             <thead>
               <tr className="border-b border-theme-border text-theme-muted uppercase tracking-widest text-[9px] font-bold">
-                <th className="py-3.5 px-6">display Name</th>
-                <th className="py-3.5 px-6">{t('email')}</th>
-                <th className="py-3.5 px-6">security Role</th>
-                <th className="py-3.5 px-6">assigned workspace</th>
-                <th className="py-3.5 px-6">operator Status</th>
-                <th className="py-3.5 px-6 text-right">actions</th>
+                <th className="py-3 px-4 md:py-3.5 md:px-6">display Name</th>
+                <th className="py-3 px-4 md:py-3.5 md:px-6">{t('email')}</th>
+                <th className="py-3 px-4 md:py-3.5 md:px-6">security Role</th>
+                <th className="py-3 px-4 md:py-3.5 md:px-6">assigned workspace</th>
+                <th className="py-3 px-4 md:py-3.5 md:px-6">operator Status</th>
+                <th className="py-3 px-4 md:py-3.5 md:px-6 text-right">actions</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#1e293b]/55 font-sans">
               {users.map((user) => (
                 <tr key={user.email} className={`hover:bg-theme-hover/30 transition ${user.status === 'Disabled' ? 'opacity-55' : ''}`}>
-                  <td className="py-4 px-6 text-sm font-semibold text-theme-white">
+                  <td className="py-3 px-4 md:py-4 md:px-6 text-xs md:text-sm font-semibold text-theme-white">
                     {user.name}
                   </td>
-                  <td className="py-4 px-6 text-xs text-theme-muted font-mono">
+                  <td className="py-3 px-4 md:py-4 md:px-6 text-[10px] md:text-xs text-theme-muted font-mono">
                     {user.email}
                   </td>
-                  <td className="py-4 px-6">
-                    <span className={`text-[10px] uppercase font-mono tracking-wider font-semibold px-2.5 py-0.5 rounded-full ${
+                  <td className="py-3 px-4 md:py-4 md:px-6">
+                    <span className={`text-[9px] md:text-[10px] uppercase font-mono tracking-wider font-semibold px-2 md:px-2.5 py-0.5 rounded-full ${
                       user.role === 'Owner' ? 'bg-emerald-500/10 text-emerald-400' :
                       'bg-blue-500/10 text-blue-400'
                     }`}>
                       {user.role}
                     </span>
                   </td>
-                  <td className="py-4 px-6 text-xs text-theme-muted font-mono">
+                  <td className="py-3 px-4 md:py-4 md:px-6 text-[10px] md:text-xs text-theme-muted font-mono">
                     {user.department}
                   </td>
-                  <td className="py-4 px-6">
-                    <div className="flex items-center gap-1.5 text-xs">
-                      <span className={`w-2 h-2 rounded-full ${user.status === 'Active' ? 'bg-emerald-500' : 'bg-rose-500'}`} />
+                  <td className="py-3 px-4 md:py-4 md:px-6">
+                    <div className="flex items-center gap-1.5 text-[11px] md:text-xs">
+                      <span className={`w-1.5 h-1.5 md:w-2 md:h-2 rounded-full ${user.status === 'Active' ? 'bg-emerald-500' : 'bg-rose-500'}`} />
                       <span className="text-theme-muted">{user.status}</span>
                     </div>
                   </td>
-                  <td className="py-4 px-6 text-right">
-                    <div className="flex items-center justify-end gap-2">
+                  <td className="py-3 px-4 md:py-4 md:px-6 text-right">
+                    <div className="flex items-center justify-end gap-1 md:gap-2">
                       <button
                         onClick={() => handleOpenEditModal(user)}
-                        className="p-1 px-2.5 bg-theme-hover/55 text-theme-muted hover:text-white rounded-md hover:bg-gray-800 transition text-[10px] font-semibold flex items-center gap-1"
+                        className="p-1 md:px-2.5 bg-theme-hover/55 text-theme-muted hover:text-white rounded-md hover:bg-gray-800 transition text-[10px] font-semibold flex items-center gap-1"
                       >
                         <Edit3 className="w-3 h-3 text-theme-muted" />
-                        Edit
+                        <span className="hidden md:inline">Edit</span>
                       </button>
                       <button
                         onClick={() => handleToggleStatus(user)}
@@ -286,7 +286,7 @@ export const Users: React.FC = () => {
                 />
               </div>
 
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 md:gap-4">
                 <div>
                   <label className="block text-theme-muted mb-1 font-medium">Assigned Role</label>
                   <select

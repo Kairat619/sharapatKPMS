@@ -582,12 +582,12 @@ Department: Logistics evaluators (${dept})
       <form onSubmit={handleSubmit} className="space-y-6">
         
         {/* Tier 1: General & Attribution */}
-        <div className="bg-theme-panel border border-theme-border p-6 rounded-2xl space-y-4">
+        <div className="bg-theme-panel border border-theme-border p-4 md:p-6 rounded-2xl space-y-4">
           <div className="flex items-center gap-2 border-b border-theme-border pb-3 mb-4">
-            <Calendar className="w-4.5 h-4.5 text-emerald-600 dark:text-emerald-400" />
-            <span className="text-xs font-semibold uppercase tracking-wider text-theme-white">1. Attribution & Profile</span>
+            <Calendar className="w-4 h-4 md:w-4.5 md:h-4.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
+            <span className="text-[11px] md:text-xs font-semibold uppercase tracking-wider text-theme-white">1. Attribution & Profile</span>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4">
             <div>
               <label className="block text-xs font-medium text-theme-muted mb-1">{t('date')}</label>
               <input
@@ -645,7 +645,7 @@ Department: Logistics evaluators (${dept})
               )}
             </div>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4 pt-2">
             <div>
               <label className="block text-xs font-medium text-theme-muted mb-1">{t('marketer')}</label>
               <input
@@ -680,12 +680,12 @@ Department: Logistics evaluators (${dept})
         </div>
 
         {/* Tier 2: Organic Reach & Traffic */}
-        <div className="bg-theme-panel border border-theme-border p-6 rounded-2xl space-y-4">
+        <div className="bg-theme-panel border border-theme-border p-4 md:p-6 rounded-2xl space-y-4">
           <div className="flex items-center gap-2 border-b border-theme-border pb-3 mb-4">
-            <Layers className="w-4.5 h-4.5 text-emerald-600 dark:text-emerald-400" />
-            <span className="text-xs font-semibold uppercase tracking-wider text-theme-white">2. Reach & Follower Traffic</span>
+            <Layers className="w-4 h-4 md:w-4.5 md:h-4.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
+            <span className="text-[11px] md:text-xs font-semibold uppercase tracking-wider text-theme-white">2. Reach & Follower Traffic</span>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
             <div>
               <label className="block text-xs font-medium text-theme-muted mb-1">{t('reach')}</label>
               <input
@@ -730,7 +730,7 @@ Department: Logistics evaluators (${dept})
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4 pt-2">
             <div>
               <label className="block text-xs font-medium text-theme-muted mb-1">{t('startingFollowers')}</label>
               <input
@@ -756,12 +756,12 @@ Department: Logistics evaluators (${dept})
         </div>
 
         {/* Tier 3: Output Counts */}
-        <div className="bg-theme-panel border border-theme-border p-6 rounded-2xl space-y-4">
+        <div className="bg-theme-panel border border-theme-border p-4 md:p-6 rounded-2xl space-y-4">
           <div className="flex items-center gap-2 border-b border-theme-border pb-3 mb-4">
-            <BarChart2 className="w-4.5 h-4.5 text-emerald-600 dark:text-emerald-400" />
-            <span className="text-xs font-semibold uppercase tracking-wider text-theme-white">3. Creative Content Output</span>
+            <BarChart2 className="w-4 h-4 md:w-4.5 md:h-4.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
+            <span className="text-[11px] md:text-xs font-semibold uppercase tracking-wider text-theme-white">3. Creative Content Output</span>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
             <div>
               <label className="block text-xs font-medium text-theme-muted mb-1">{t('stories')}</label>
               <input
@@ -807,12 +807,12 @@ Department: Logistics evaluators (${dept})
         </div>
 
         {/* Tier 4: Business Conversion */}
-        <div className="bg-theme-panel border border-theme-border p-6 rounded-2xl space-y-4">
+        <div className="bg-theme-panel border border-theme-border p-4 md:p-6 rounded-2xl space-y-4">
           <div className="flex items-center gap-2 border-b border-theme-border pb-3 mb-4">
-            <DollarSign className="w-4.5 h-4.5 text-emerald-600 dark:text-emerald-400" />
-            <span className="text-xs font-semibold uppercase tracking-wider text-theme-white">4. Conversion & Ad Spend</span>
+            <DollarSign className="w-4 h-4 md:w-4.5 md:h-4.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
+            <span className="text-[11px] md:text-xs font-semibold uppercase tracking-wider text-theme-white">4. Conversion & Ad Spend</span>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
             <div>
               <label className="block text-xs font-medium text-theme-muted mb-1">{t('leads')}</label>
               <input
@@ -872,7 +872,7 @@ Department: Logistics evaluators (${dept})
           const calc = calculateKpiTotal();
           
           return (
-            <div className="bg-theme-panel border border-theme-border p-6 rounded-2xl space-y-6">
+            <div className="bg-theme-panel border border-theme-border p-4 md:p-6 rounded-2xl space-y-6">
               <div className="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-theme-border pb-3 gap-2">
                 <div className="flex items-center gap-2">
                   <Calculator className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
@@ -1628,7 +1628,7 @@ Department: Logistics evaluators (${dept})
                       
                       <div className="pt-2">
                         <span className="text-[10px] uppercase text-theme-dim block">Қорытынды Төлем (Estimated Total Salary)</span>
-                        <div className="text-2xl font-black text-emerald-600 dark:text-emerald-400 tracking-tight mt-1 font-sans">
+                        <div className="text-xl md:text-2xl font-black text-emerald-600 dark:text-emerald-400 tracking-tight mt-1 font-sans">
                           {calc.grandTotal.toLocaleString()} ₸
                         </div>
                       </div>
@@ -1656,9 +1656,9 @@ Department: Logistics evaluators (${dept})
         })()}
 
         {/* Submission buttons */}
-        <div className="flex justify-between items-center bg-theme-sub p-4 rounded-2xl border border-theme-border">
+        <div className="flex flex-col sm:flex-row justify-between items-stretch sm:items-center gap-3 bg-theme-sub p-3 md:p-4 rounded-2xl border border-theme-border">
           <div className="flex items-center gap-2">
-            <span className={`w-2 h-2 rounded-full ${draftSaved ? 'bg-amber-400 animate-pulse' : 'bg-gray-500'}`}></span>
+            <span className={`w-2 h-2 rounded-full shrink-0 ${draftSaved ? 'bg-amber-400 animate-pulse' : 'bg-gray-500'}`}></span>
             <span className="text-[11px] text-theme-muted">
               {draftSaved ? t('autoSaved') : 'No unsaved modifications'}
             </span>
@@ -1666,9 +1666,9 @@ Department: Logistics evaluators (${dept})
           <button
             type="submit"
             disabled={loading}
-            className="flex items-center gap-2 px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-semibold shadow-lg shadow-emerald-600/15 transition disabled:opacity-50"
+            className="flex items-center justify-center gap-2 px-5 md:px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-semibold shadow-lg shadow-emerald-600/15 transition disabled:opacity-50"
           >
-            <Save className="w-4 h-4 text-white" />
+            <Save className="w-4 h-4 text-white shrink-0" />
             {loading ? t('submitting') : t('submitReport')}
           </button>
         </div>
